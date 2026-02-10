@@ -169,7 +169,3 @@ All errors return appropriate HTTP status codes with:
 - **Deployment:** Render
 
 ---
-
-## 📝 License
-
-ISC
